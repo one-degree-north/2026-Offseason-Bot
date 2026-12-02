@@ -67,5 +67,6 @@
     "offseason",
     "Slapdown",
     "telemeterize"
-  ]
+  ],
+  "java.debug.settings.onBuildFailureProceed": true
 }
