@@ -90,7 +90,7 @@ public class ElevatorSubsystem extends SubsystemBase {
         switch(elevatorMode) {
             case NORMAL:
                 m_leader.setControl(m_motionMagicRequest.withPosition(
-                targetHeight / ElevatorConstants.kInchesPerMotorRotation));
+                elevatorHeightToMotorRotation(elevatorHeight)));
                 break;
             case MANUAL:
                 break;
