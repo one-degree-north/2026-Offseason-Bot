@@ -171,14 +171,14 @@ public class RobotContainer {
 
         // Run SysId routines when holding back/start and X/Y.
         // Note that each routine should be run exactly once in a single log.
-        driverController.create().and(driverController.triangle())
-                .whileTrue(drivetrain.sysIdDynamic(Direction.kForward));
-        driverController.create().and(driverController.square())
-                .whileTrue(drivetrain.sysIdDynamic(Direction.kReverse));
-        driverController.options().and(driverController.triangle())
-                .whileTrue(drivetrain.sysIdQuasistatic(Direction.kForward));
-        driverController.options().and(driverController.square())
-                .whileTrue(drivetrain.sysIdQuasistatic(Direction.kReverse));
+        // driverController.create().and(driverController.triangle())
+        //         .whileTrue(drivetrain.sysIdDynamic(Direction.kForward));
+        // driverController.create().and(driverController.square())
+        //         .whileTrue(drivetrain.sysIdDynamic(Direction.kReverse));
+        // driverController.options().and(driverController.triangle())
+        //         .whileTrue(drivetrain.sysIdQuasistatic(Direction.kForward));
+        // driverController.options().and(driverController.square())
+        //         .whileTrue(drivetrain.sysIdQuasistatic(Direction.kReverse));
 
         // Reset the field-centric heading on the right joystick press.
         driverController.L1().onTrue(drivetrain.runOnce(drivetrain::seedFieldCentric));

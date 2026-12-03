@@ -2,7 +2,6 @@ package frc.robot.constants.subsystems;
 
 import com.ctre.phoenix6.signals.NeutralModeValue;
 
-
 public final class ElevatorConstants {
 
     private ElevatorConstants() {} 
@@ -11,8 +10,6 @@ public final class ElevatorConstants {
     public static final int kLeaderMotorID = 5;
     public static final int kFollowerMotorID = 6;
     public static final String kCANBus = "rio";
-
-    //TODO: verify in CAD. Set true if the two motors are mounted on opposite
     
     public static final boolean kFollowerOpposed = true;
 
@@ -35,21 +32,18 @@ public final class ElevatorConstants {
     public static final double kCarriageMass = 15.0;
 
     
-    // TODO: tape-measure. Used later for soft limits.
-    
 
     public static final double kMinHeightInches = 0.0;
-    public static final double kMaxHeightInches = 50.0; // TODO: tape-measure
-
+    public static final double kMaxHeightInches = 50.0;
     //Motion Magic Constant
 
-    public static final double kP = 0.0;
+    public static final double kP = 8.5;
     public static final double kI = 0.0;   // not provided; leave at 0
     public static final double kD = 0.0;
 
-    public static final double kS = 0.0;
+    public static final double kS = 0.0005;
     public static final double kG = 0.21044;  
-    public static final double kV = 1.193;   
+    public static final double kV = 1.2;   
     public static final double kA = 0.0;    
 
     

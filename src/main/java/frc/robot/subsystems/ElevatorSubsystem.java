@@ -42,7 +42,7 @@ public class ElevatorSubsystem extends SubsystemBase {
     private double elevatorPreviousVelocity = 0.0;
     private double motorVoltage = 0.0;
     private double motorCurrent = 0.0;
-    private double targetHeight = 0.0;
+    private double targetHeight = ElevatorConstants.kStowedHeightInches;
 
     private final VoltageOut m_voltageRequest = new VoltageOut(0).withUpdateFreqHz(0);
     private final MotionMagicVoltage m_motionMagicRequest = new MotionMagicVoltage(0).withUpdateFreqHz(0);
@@ -90,7 +90,7 @@ public class ElevatorSubsystem extends SubsystemBase {
         switch(elevatorMode) {
             case NORMAL:
                 m_leader.setControl(m_motionMagicRequest.withPosition(
-                elevatorHeightToMotorRotation(elevatorHeight)));
+                elevatorHeightToMotorRotation(targetHeight)));
                 break;
             case MANUAL:
                 break;
