@@ -31,8 +31,8 @@ public class DrivetrainTunerConstants {
         // When using closed-loop control, the drive motor uses the control
         // output type specified by SwerveModuleConstants.DriveMotorClosedLoopOutput
         private static final Slot0Configs driveGains = new Slot0Configs()
-                        .withKP(0.1).withKI(0).withKD(0)
-                        .withKS(0).withKV(0.124);
+                        .withKP(0.084665).withKI(0).withKD(0)
+                        .withKS(0.17097).withKV(0.11385);
 
         // The closed-loop output type to use for the steer motors;
         // This affects the PID/FF gains for the steer motors
@@ -171,7 +171,7 @@ public class DrivetrainTunerConstants {
         private static final Distance kBackLeftYPos = Inches.of(11.375);
 
         // Back Right
-        private static final int kBackRightDriveMotorId = 5;
+        private static final int kBackRightDriveMotorId = 41;
         private static final int kBackRightSteerMotorId = 42;
         private static final int kBackRightEncoderId = 43;
         private static final Angle kBackRightEncoderOffset = Rotations.of(0.035400390625);
