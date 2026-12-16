@@ -25,8 +25,8 @@ public class DrivetrainTunerConstants {
         // the
         // output type specified by SwerveModuleConstants.SteerMotorClosedLoopOutput
         private static final Slot0Configs steerGains = new Slot0Configs()
-                        .withKP(100).withKI(0).withKD(0.5)
-                        .withKS(0.1).withKV(2.33).withKA(0)
+                        .withKP(40.934).withKI(0).withKD(1.9856)
+                        .withKS(0.11665).withKV(2.118).withKA(0.069487)
                         .withStaticFeedforwardSign(StaticFeedforwardSignValue.UseClosedLoopSign);
         // When using closed-loop control, the drive motor uses the control
         // output type specified by SwerveModuleConstants.DriveMotorClosedLoopOutput

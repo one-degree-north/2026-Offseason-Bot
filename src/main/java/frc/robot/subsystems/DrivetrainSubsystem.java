@@ -371,7 +371,7 @@ public class DrivetrainSubsystem extends TunerSwerveDrivetrain implements Subsys
                             .withWheelForceFeedforwardsY(ff.robotRelativeForcesYNewtons())),
                     new PPHolonomicDriveController(
                             new PIDConstants(5.0, 0.0, 0.0), // Translation PID
-                            new PIDConstants(5.0, 0.0, 0.0)), // Rotation PID
+                            new PIDConstants(3.7363, 0.0, 0.99323)), // Rotation PID
                     config,
                     // Mirror paths on the red alliance (origin stays on blue side)
                     () -> DriverStation.getAlliance()

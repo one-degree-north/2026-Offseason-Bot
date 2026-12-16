@@ -18,7 +18,7 @@ public final class AimCommands {
             DoubleSupplier yInput) {
         var request = new SwerveRequest.FieldCentricFacingAngle()
                 .withDriveRequestType(DriveRequestType.OpenLoopVoltage);
-        request.withHeadingPID(6.0, 0, 0);
+        request.withHeadingPID(3.7363, 0, 0.99323);
         return drivetrain.applyRequest(() -> {
             var pose = drivetrain.getState().Pose;
             var goal = ConeClashField.AllianceFlip.forAlliance(FieldConstants.GOAL_CENTER);
